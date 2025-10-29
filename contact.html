@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Sage Grove Café</title>
+  <meta name="description" content="Contact Sage Grove Café.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Sage Grove Café logo" class="logo">
+      <h1 class="site-title">Sage Grove Café</h1>
+    </div>
+    <nav role="navigation" aria-label="Main navigation">
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <p>If you have questions, email us at <strong>sagegrovecafe@gamil.com</strong>.</p>
+
+      <form class="contact-form" action="#" method="post" onsubmit="alert('This form is a demo for the class project and does not send messages'); return false;" aria-label="Contact form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="button">Send Message</button>
+      </form>
+
+      <p class="alt-contact">Or reach us at: <a href="mailto:sagegrovecafe@gamil.com">sagegrovecafe@gamil.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; 2025 Sage Grove Café — class project.</p>
+  </footer>
+</body>
+</html>
